@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ay Ay Ay María - Comida Mexicana Auténtica en Villa La Angostura</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .title-font {
+            font-family: 'Bebas Neue', cursive;
+        }
+        
+        .hero-video {
+            object-fit: cover;
+            width: 100%;
+            height: 100vh;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-video {
+                height: 70vh;
+            }
+        }
+        
+        .gradient-mexican {
+            background: linear-gradient(135deg, #D84315 0%, #FF5722 50%, #FFC107 100%);
+        }
+        
+        .text-shadow {
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+        }
+        
+        .margarita-glow {
+            box-shadow: 0 0 30px rgba(255, 193, 7, 0.6);
+        }
+        
+        .menu-card:hover {
+            transform: scale(1.05);
+            transition: all 0.3s ease;
+        }
+        
+        .papel-picado {
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(216, 67, 21, 0.1) 35px, rgba(216, 67, 21, 0.1) 70px);
+        }
+    </style>
+</head>
+<body class="bg-amber-50">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-gradient-mexican shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                        <span class="text-3xl">🌶️</span>
+                    </div>
+                    <span class="ml-3 text-white text-2xl title-font">Ay Ay Ay María</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 text-white font-semibold">
+                    <a href="#inicio" class="hover:text-yellow-300 transition">Inicio</a>
+                    <a href="#especialidades" class="hover:text-yellow-300 transition">Especialidades</a>
+                    <a href="#menu" class="hover:text-yellow-300 transition">Menú</a>
+                    <a href="#galeria" class="hover:text-yellow-300 transition">Galería</a>
+                    <a href="#ubicacion" class="hover:text-yellow-300 transition">Ubicación</a>
+                </div>
+                
+                <a href="https://wa.me/542944216166?text=Hola%20Ay%20Ay%20Ay%20Maria!" 
+                   class="bg-white text-orange-600 px-6 py-3 rounded-full font-bold hover:bg-yellow-300 transition">
+                    <i class="fab fa-whatsapp mr-2"></i>Reservar
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative h-screen">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="https://res.cloudinary.com/dnpolvrz5/video/upload/v1735330000/ayayaymaria-hero.mp4" type="video/mp4">
+        </video>
+        
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent flex items-center justify-center">
+            <div class="text-center text-white px-4">
+                <span class="inline-block bg-orange-600 text-white px-6 py-2 rounded-full text-sm font-bold mb-4 animate-pulse">
+                    🌯 COMIDA MEXICANA AUTÉNTICA
+                </span>
+                <h1 class="text-7xl md:text-9xl title-font text-shadow mb-6">Ay Ay Ay María</h1>
+                <p class="text-2xl md:text-3xl text-shadow mb-8">Sabores auténticos de México en el corazón de la Patagonia</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#menu" class="gradient-mexican px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition">
+                        Ver Menú Completo
+                    </a>
+                    <a href="https://wa.me/542944216166" class="bg-white text-orange-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-yellow-300 transition">
+                        Hacer Reserva
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Especialidades / Margaritas Highlight -->
+    <section id="especialidades" class="py-20 papel-picado">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-orange-600 font-bold text-lg">✨ NUESTRA ESPECIALIDAD ✨</span>
+                <h2 class="text-5xl md:text-6xl title-font text-orange-700 mt-2">Las Mejores Margaritas</h2>
+                <p class="text-xl text-gray-700 mt-4">"Las más ricas que probé en mi vida" - Nuestros clientes</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-xl margarita-glow text-center">
+                    <div class="text-6xl mb-4">🍹</div>
+                    <h3 class="text-2xl title-font text-orange-600 mb-3">Margarita Clásica</h3>
+                    <p class="text-gray-600">Tequila premium, jugo de limón natural, triple sec y sal de mar</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-xl margarita-glow text-center">
+                    <div class="text-6xl mb-4">🍓</div>
+                    <h3 class="text-2xl title-font text-orange-600 mb-3">Margarita de Frutilla</h3>
+                    <p class="text-gray-600">Frutillas frescas, tequila, y un toque de menta</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-xl margarita-glow text-center">
+                    <div class="text-6xl mb-4">🥥</div>
+                    <h3 class="text-2xl title-font text-orange-600 mb-3">Margarita de Maracuyá</h3>
+                    <p class="text-gray-600">Exótica, refrescante y perfecta para el verano patagónico</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platos Favoritos -->
+    <section class="py-20 bg-gradient-to-br from-orange-100 to-yellow-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-orange-600 font-bold text-lg">🌮 NUESTROS CLÁSICOS</span>
+                <h2 class="text-5xl md:text-6xl title-font text-orange-700 mt-2">Lo Que Elegís Siempre</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-white rounded-xl p-6 shadow-lg menu-card">
+                    <div class="text-5xl text-center mb-4">🌯</div>
+                    <h3 class="text-xl font-bold text-orange-600 text-center">Burritos</h3>
+                    <p class="text-gray-600 text-center mt-2">Rellenos generosos con carne, pollo o veggie</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-lg menu-card">
+                    <div class="text-5xl text-center mb-4">🌮</div>
+                    <h3 class="text-xl font-bold text-orange-600 text-center">Tacos</h3>
+                    <p class="text-gray-600 text-center mt-2">Auténticos, crujientes y llenos de sabor</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-lg menu-card">
+                    <div class="text-5xl text-center mb-4">🧀</div>
+                    <h3 class="text-xl font-bold text-orange-600 text-center">Quesadillas</h3>
+                    <p class="text-gray-600 text-center mt-2">Queso fundido con tu relleno favorito</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 shadow-lg menu-card">
+                    <div class="text-5xl text-center mb-4">🥑</div>
+                    <h3 class="text-xl font-bold text-orange-600 text-center">Nachos</h3>
+                    <p class="text-gray-600 text-center mt-2">Con guacamole exquisito hecho en casa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed -->
+    <section id="galeria" class="py-20 bg-orange-600">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-5xl title-font text-white mb-4">@elmexicanovla</h2>
+                <p class="text-white text-xl">Síguenos en Instagram para ver nuestras creaciones diarias</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <div class="aspect-square rounded-lg overflow-hidden shadow-xl">
+                    <img src="https://res.cloudinary.com/dnpolvrz5/image/upload/v1735330000/ayay1.jpg" alt="Tacos" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                </div>
+                <div class="aspect-square rounded-lg overflow-hidden shadow-xl">
+                    <img src="https://res.cloudinary.com/dnpolvrz5/image/upload/v1735330000/ayay2.jpg" alt="Margaritas" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                </div>
+                <div class="aspect-square rounded-lg overflow-hidden shadow-xl">
+                    <img src="https://res.cloudinary.com/dnpolvrz5/image/upload/v1735330000/ayay3.jpg" alt="Burritos" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                </div>
+                <div class="aspect-square rounded-lg overflow-hidden shadow-xl">
+                    <img src="https://res.cloudinary.com/dnpolvrz5/image/upload/v1735330000/ayay4.jpg" alt="Nachos" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                </div>
+                <div class="aspect-square rounded-lg overflow-hidden shadow-xl">
+                    <img src="https://res.cloudinary.com/dnpolvrz5/image/upload/v1735330000/ayay5.jpg" alt="Ambiente" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                </div>
+                <div class="aspect-square rounded-lg overflow-hidden shadow-xl">
+                    <img src="https://res.cloudinary.com/dnpolvrz5/image/upload/v1735330000/ayay6.jpg" alt="Postres" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                </div>
+            </div>
+            
+            <div class="text-center mt-10">
+                <a href="https://instagram.com/elmexicanovla" target="_blank" class="bg-white text-orange-600 px-8 py-4 rounded-full font-bold text-lg inline-block hover:bg-yellow-300 transition">
+                    <i class="fab fa-instagram mr-2"></i>Ver más en Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reseñas -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-orange-600 font-bold text-lg">⭐ 4.6 ESTRELLAS • 1,933 RESEÑAS</span>
+                <h2 class="text-5xl title-font text-orange-700 mt-2">Lo Que Dicen Nuestros Clientes</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-orange-50 to-yellow-50 p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-orange-600 rounded-full flex items-center justify-center text-white font-bold">V</div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-gray-800">Verónica Alarcón</h4>
+                            <div class="text-yellow-500">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Las Margaritas más ricas que probé en mi vida. La comida excelente y abundante cada plato. Volveremos seguro!"</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-orange-50 to-yellow-50 p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-orange-600 rounded-full flex items-center justify-center text-white font-bold">D</div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-gray-800">Dac</h4>
+                            <div class="text-yellow-500">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Sin dudas el mejor lugar de Villa. La atención de Cecilia es excelente, siempre te atiende con una sonrisa. Comida de 10!"</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-orange-50 to-yellow-50 p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-orange-600 rounded-full flex items-center justify-center text-white font-bold">V</div>
+                        <div class="ml-4">
+                            <h4 class="font-bold text-gray-800">Verónica B</h4>
+                            <div class="text-yellow-500">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"El lugar más buscado de la villa para comer rico y pasarlo lindo. Buenos precios y la comida excelente!!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación -->
+    <section id="ubicacion" class="py-20 gradient-mexican">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <h2 class="text-5xl title-font mb-6">Encontranos en Villa La Angostura</h2>
+                    <div class="space-y-6 text-lg">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-3xl mr-4"></i>
+                            <div>
+                                <h3 class="font-bold text-xl mb-2">Dirección</h3>
+                                <p>Cerro Belvedere 204, Villa La Angostura</p>
+                                <p class="text-yellow-200 text-sm">A dos cuadras del centro</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <i class="fas fa-clock text-3xl mr-4"></i>
+                            <div>
+                                <h3 class="font-bold text-xl mb-2">Horarios</h3>
+                                <p>Almuerzo: 12:30 - 15:00</p>
+                                <p>Cena: 20:00 - 23:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <i class="fas fa-phone text-3xl mr-4"></i>
+                            <div>
+                                <h3 class="font-bold text-xl mb-2">Contacto</h3>
+                                <p>0294 15-421-6166</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/542944216166" class="mt-8 inline-block bg-white text-orange-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-yellow-300 transition">
+                        <i class="fab fa-whatsapp mr-2"></i>Hacer Reserva
+                    </a>
+                </div>
+                
+                <div class="rounded-2xl overflow-hidden shadow-2xl h-96">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3069.8!2d-71.6454537!3d-40.7643111!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9610bf6876155555%3A0x9083a32558e86fa7!2sAy%20Ay%20Ay%20Mar%C3%ADa!5e0!3m2!1ses!2sar!4v1735330000000!5m2!1ses!2sar" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="mb-6">
+                <h3 class="text-3xl title-font text-orange-500 mb-2">Ay Ay Ay María</h3>
+                <p class="text-gray-400">Comida Mexicana Auténtica desde 2010</p>
+            </div>
+            
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="https://instagram.com/elmexicanovla" class="text-2xl hover:text-orange-500 transition">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/542944216166" class="text-2xl hover:text-orange-500 transition">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://facebook.com/ayayaymaria" class="text-2xl hover:text-orange-500 transition">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+            
+            <p class="text-gray-500 text-sm">&copy; 2024 Ay Ay Ay María. Todos los derechos reservados. Página diseñada por Bolt-G.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
